@@ -1,3 +1,4 @@
+
 services:
   - type: web
     name: 6native-tailor
@@ -50,7 +51,7 @@ services:
 
 databases:
   - name: 6native-tailor-db
-    databaseName: 6native
-    user: 6native
+    databaseName: native_tailor
+    user: native_tailor
     plan: 0.1c-256mb
     diskSizeGB: 1
